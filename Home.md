@@ -6,7 +6,7 @@
 ## 使用案例設計圖
 ![Imgur](https://i.imgur.com/M4BvwyQ.jpg) <br>
 ## 使用案例規格
-edit <br>
+![Imgur](https://i.imgur.com/OYzBkBs.png) <br>
 ## 類別圖
 ![Imgur](https://i.imgur.com/ylk5yyw.jpg) <br>
  
