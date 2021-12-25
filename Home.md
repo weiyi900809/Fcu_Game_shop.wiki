@@ -4,7 +4,7 @@
 小組成員: 蕭百淳 D0852886 邱崴義 D0853177 <br>
 
 ## 使用案例設計圖
-![Imgur](https://i.imgur.com/M4BvwyQ.jpg) <br>
+![Imgur](https://i.imgur.com/uDHrqz4.jpg) <br>
 ## 使用案例規格
 ![Imgur](https://i.imgur.com/OYzBkBs.png) <br>
 ## 類別圖
