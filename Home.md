@@ -10,6 +10,8 @@
 ## 類別圖
 ![Imgur](https://i.imgur.com/ylk5yyw.jpg) <br>
 ## 網站功能
+能讓使用者註冊、登入並把產品加入購物車後可以選擇是否要清除或是送出訂單。
+並且能夠查詢現有的產品以及加入產品、修改產品。
 ## 所使用的軟工工具
 mySQL, IntelliJ IDEA, spring boot, bootstrap jquery_ajax
  
