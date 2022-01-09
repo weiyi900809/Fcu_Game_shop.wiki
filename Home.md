@@ -10,7 +10,7 @@
 ## 類別圖
 ![Imgur](https://i.imgur.com/ylk5yyw.jpg) <br>
 ## 網站功能
-## 軟工工具
-spring boot, bootstrap jquery_ajax
+## 所使用的軟工工具
+mySQL, IntelliJ IDEA, spring boot, bootstrap jquery_ajax
  
 
