@@ -17,6 +17,8 @@ mySQL：資料庫, <br>
 IntelliJ IDEA：開發工具, <br>
 spring boot：簡化過後的MVC框架 能更快的配置專案, <br>
 bootstrap：css框架, <br>
-jquery_ajax：jquery函式庫實作RESTful API 的方法 <br>
+jquery_ajax：jquery函式庫實作RESTful API 的方法, <br>
+Jenkins : 整合、測試環境, <br>
+Github : 上傳code
  
 
